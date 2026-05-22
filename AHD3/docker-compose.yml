@@ -1,0 +1,14 @@
+services:
+  mi_servicio_php:
+    image: php:8.5
+    ports:
+      - "8080:80"
+    volumes:
+      - ./src:/var/www/html
+  mi_servicio_javascript:
+    image: node:24
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./js:/app
+      
